@@ -1,0 +1,16 @@
+work/
+__pycache__/
+*.pyc
+.venv/
+batch_log.txt
+batch_summary.txt
+*.mov
+*.mp4
+*.exe
+*.dll
+*.safetensors
+frame_drops.csv
+*_dropfix/
+*_scan/
+*_batch/
+test_footage/
