@@ -96,4 +96,4 @@ The best way to get help is what Mostafa did himself: give the whole project to 
 
 ## License
 
-You may use, modify, extend and share this project for non-commercial purposes under the [RandomDropHunter Non-Commercial License](LICENSE). Commercial use, including paid video production, requires separate written permission. Third-party dependencies and model weights have their own licenses.
+The project code and documentation are available under the [MIT License](LICENSE), including for commercial use. Retain the copyright and permission notices when distributing copies or substantial portions. Third-party dependencies and model weights have their own licenses.
